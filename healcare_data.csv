@@ -1,0 +1,201 @@
+claim_id,patient_name,age,gender,policy_no,plan_type,hospital_name,diagnosis,admission_date,discharge_date,claimed_amount,approved_amount,claim_status,city,remarks
+HF-CLM-0001,Arjun Sharma,68,Male,HF-POL-51359,Silver Plan,Ruby Hall Clinic,Dengue,2023-12-27,2024-01-08,184229.38,127526.38,Rejected,Hyderabad,
+HF-CLM-0002,Priya Patel,40,Male,HF-POL-35443,Platinum Plan,Manipal Hospital,Typhoid,2024-05-10,2024-05-15,291211.08,235838.68,Rejected,Chennai,Documents verified
+HF-CLM-0003,Rahul Verma,66,Male,HF-POL-93606,Basic Plan,Fortis Healthcare,Diabetes Type 2,2024-06-30,2024-07-03,113352.97,93101.73,Pending,Ahmedabad,Network hospital
+HF-CLM-0004,Sneha Iyer,52,Male,HF-POL-18564,Basic Plan,Lilavati Hospital,Hypertension,2024-03-27,2024-04-02,77823.65,,Approved,Bengaluru,Awaiting discharge summary
+HF-CLM-0005,Vikram Singh,48,Male,HF-POL-78494,Basic Plan,Lilavati Hospital,Cataract,2024-07-30,2024-08-04,38646.46,31814.89,Pending,Lucknow,Network hospital
+HF-CLM-0006,Anjali Gupta,70,Male,HF-POL-91987,Gold Plan,Max Healthcare,Hypertension,2023-11-09,2023-11-19,250305.79,224282.93,Rejected,Hyderabad,Awaiting discharge summary
+HF-CLM-0007,Rohan Mehta,52,Female,HF-POL-14278,Gold Plan,Max Healthcare,Appendicitis,2024-07-19,2024-07-21,66830.38,58526.6,Under Review,Delhi,
+HF-CLM-0008,Divya Nair,34,Female,HF-POL-25043,Gold Plan,AIIMS,Appendicitis,2023-08-28,2023-09-12,109499.08,91532.01,Rejected,Delhi,Documents verified
+HF-CLM-0009,Karan Joshi,40,Female,HF-POL-26299,Basic Plan,Max Healthcare,Kidney Stone,2023-06-19,2023-07-02,126506.67,104707.4,Pending,Jaipur,
+HF-CLM-0010,Pooja Rao,49,Female,HF-POL-89129,Platinum Plan,Apollo Hospitals,Hypertension,2024-05-20,2024-05-28,36774.53,,Rejected,Lucknow,
+HF-CLM-0011,Amit Kumar,70,Male,HF-POL-71669,Basic Plan,Max Healthcare,Dengue,2023-01-22,2023-02-04,270551.23,166684.63,Under Review,Ahmedabad,Documents verified
+HF-CLM-0012,Neha Agarwal,32,Female,HF-POL-63955,Basic Plan,Max Healthcare,Kidney Stone,2024-04-26,2024-05-02,166297.5,106736.38,Approved,Ahmedabad,Documents verified
+HF-CLM-0013,Suresh Pillai,54,Male,HF-POL-96200,Basic Plan,Medanta,Diabetes Type 2,2023-11-19,2023-11-24,132693.15,101068.39,Rejected,Jaipur,Pre-existing condition
+HF-CLM-0014,Kavya Reddy,39,Male,HF-POL-47752,Basic Plan,Lilavati Hospital,Hypertension,2024-05-25,2024-06-05,179606.18,,Approved,Lucknow,
+HF-CLM-0015,Manish Tiwari,27,Male,HF-POL-24871,Basic Plan,Fortis Healthcare,Dengue,2023-09-03,2023-09-15,67559.37,55459.52,Under Review,Chennai,
+HF-CLM-0016,Ritu Bhandari,57,Male,HF-POL-60277,Gold Plan,Wockhardt,Asthma,2023-10-07,2023-10-14,334715.96,233461.83,Rejected,Delhi,Pre-existing condition
+HF-CLM-0017,Deepak Malhotra,40,Female,HF-POL-86931,Basic Plan,AIIMS,Cataract,2024-02-29,2024-03-06,374028.12,347180.3,Under Review,Pune,Pre-existing condition
+HF-CLM-0018,Swati Desai,34,Male,HF-POL-84946,Basic Plan,Manipal Hospital,Kidney Stone,2024-07-19,2024-08-01,219654.87,160064.91,Approved,Pune,
+HF-CLM-0019,Nikhil Saxena,72,Male,HF-POL-74923,Silver Plan,AIIMS,Asthma,2024-04-29,2024-05-11,365804.92,364109.63,Pending,Delhi,
+HF-CLM-0020,Asha Krishnan,48,Male,HF-POL-19807,Basic Plan,Max Healthcare,Typhoid,2024-03-26,2024-03-28,212750.68,189130.57,Under Review,Delhi,
+HF-CLM-0021,Rajesh Yadav,62,Female,HF-POL-80912,Silver Plan,Wockhardt,Hypertension,2023-12-03,2023-12-17,271371.21,266393.13,Rejected,Chennai,Awaiting discharge summary
+HF-CLM-0022,Sunita Choudhary,28,Female,HF-POL-31805,Platinum Plan,Apollo Hospitals,Diabetes Type 2,2023-04-03,2023-04-10,391443.4,345079.41,Pending,Mumbai,Pre-existing condition
+HF-CLM-0023,Vivek Pandey,65,Male,HF-POL-32280,Gold Plan,Fortis Healthcare,COVID-19,2024-01-03,2024-01-09,175121.28,133936.38,Under Review,Lucknow,
+HF-CLM-0024,Meera Nambiar,51,Female,HF-POL-70236,Platinum Plan,Apollo Hospitals,Cataract,2023-09-04,2023-09-12,365567.46,,Pending,Jaipur,Awaiting discharge summary
+HF-CLM-0025,Sanjay Bhatt,49,Female,HF-POL-69878,Platinum Plan,Manipal Hospital,Kidney Stone,2023-03-17,2023-03-25,378368.08,272297.02,Under Review,Delhi,Awaiting discharge summary
+HF-CLM-0026,Lata Dubey,23,Female,HF-POL-45976,Silver Plan,Wockhardt,Diabetes Type 2,2024-01-26,2024-02-05,146788.87,129131.88,Under Review,Chennai,
+HF-CLM-0027,Harish Rathore,38,Male,HF-POL-92345,Silver Plan,Apollo Hospitals,Appendicitis,2023-08-24,2023-09-03,321763.12,217528.86,Under Review,Mumbai,
+HF-CLM-0028,Preeti Kulkarni,48,Male,HF-POL-36318,Gold Plan,Ruby Hall Clinic,Typhoid,2024-01-09,2024-01-21,56907.66,41581.72,Pending,Bengaluru,Pre-existing condition
+HF-CLM-0029,Anil Srivastava,51,Male,HF-POL-28449,Gold Plan,Medanta,Asthma,2024-05-08,2024-05-21,121580.87,112060.24,Pending,Delhi,
+HF-CLM-0030,Smita Hegde,45,Female,HF-POL-86619,Basic Plan,Narayana Health,Hypertension,2024-02-09,2024-02-10,109461.14,,Rejected,Ahmedabad,Documents verified
+HF-CLM-0031,Gaurav Chauhan,51,Female,HF-POL-95097,Basic Plan,Fortis Healthcare,Dengue,2024-07-28,2024-08-03,366526.08,229183.93,Approved,Mumbai,Pre-existing condition
+HF-CLM-0032,Nidhi Mishra,51,Female,HF-POL-97881,Basic Plan,Wockhardt,Dengue,2024-05-19,2024-05-21,43390.84,28389.13,Under Review,Delhi,
+HF-CLM-0033,Tarun Kapoor,45,Male,HF-POL-68115,Basic Plan,Manipal Hospital,Typhoid,2024-05-16,2024-05-26,166205.77,101898.52,Approved,Pune,
+HF-CLM-0034,Renu Shukla,29,Female,HF-POL-22015,Gold Plan,Wockhardt,Diabetes Type 2,2024-01-03,2024-01-04,162265.16,,Approved,Pune,Awaiting discharge summary
+HF-CLM-0035,Alok Banerjee,70,Male,HF-POL-86858,Gold Plan,Manipal Hospital,Typhoid,2023-05-09,2023-05-22,228008.3,,Rejected,Lucknow,Documents verified
+HF-CLM-0036,Pallavi Jain,33,Male,HF-POL-96646,Silver Plan,AIIMS,Diabetes Type 2,2023-10-11,2023-10-25,393691.11,321285.88,Pending,Hyderabad,
+HF-CLM-0037,Siddharth Ghosh,69,Female,HF-POL-78955,Silver Plan,Fortis Healthcare,Cataract,2023-11-28,2023-11-29,73827.25,,Under Review,Pune,
+HF-CLM-0038,Usha Patil,72,Female,HF-POL-70036,Silver Plan,Apollo Hospitals,Cataract,2023-04-22,2023-04-30,204016.28,125948.64,Under Review,Kolkata,
+HF-CLM-0039,Mohit Tripathi,42,Male,HF-POL-18609,Gold Plan,Max Healthcare,COVID-19,2023-04-21,2023-04-29,286398.52,274858.58,Pending,Kolkata,
+HF-CLM-0040,Rekha Naik,66,Male,HF-POL-95814,Gold Plan,Medanta,Cataract,2024-06-27,2024-07-02,184217.59,117838.72,Rejected,Kolkata,Pre-existing condition
+HF-CLM-0041,Abhishek Sen,49,Female,HF-POL-97177,Platinum Plan,Narayana Health,Dengue,2024-04-09,2024-04-16,169315.91,,Under Review,Delhi,Documents verified
+HF-CLM-0042,Nalini Varma,30,Male,HF-POL-86869,Platinum Plan,Fortis Healthcare,Kidney Stone,2023-03-29,2023-03-31,175591.22,131528.14,Pending,Kolkata,
+HF-CLM-0043,Vishal Thakur,35,Male,HF-POL-96079,Basic Plan,Manipal Hospital,Hypertension,2023-02-22,2023-02-27,242161.99,201277.15,Pending,Jaipur,Pre-existing condition
+HF-CLM-0044,Anita Doshi,57,Male,HF-POL-89822,Platinum Plan,Apollo Hospitals,Dengue,2023-04-28,2023-05-11,115034.44,88765.75,Pending,Chennai,Pre-existing condition
+HF-CLM-0045,Prakash Menon,64,Female,HF-POL-19120,Gold Plan,Apollo Hospitals,Hypertension,2023-12-26,2023-12-27,76655.2,,Rejected,Kolkata,Network hospital
+HF-CLM-0046,Shreya Chatterjee,58,Male,HF-POL-16895,Gold Plan,AIIMS,COVID-19,2024-04-09,2024-04-15,67176.66,49022.38,Approved,Delhi,Pre-existing condition
+HF-CLM-0047,Dinesh Rawat,35,Male,HF-POL-55242,Basic Plan,Fortis Healthcare,Appendicitis,2024-03-29,2024-04-09,172485.84,132067.84,Under Review,Jaipur,
+HF-CLM-0048,Komal Ahuja,35,Female,HF-POL-37686,Gold Plan,Max Healthcare,Appendicitis,2023-11-12,2023-11-13,92104.78,57281.14,Pending,Delhi,Documents verified
+HF-CLM-0049,Ramesh Bajaj,56,Male,HF-POL-75570,Platinum Plan,Fortis Healthcare,Kidney Stone,2024-05-24,2024-06-05,175108.73,,Approved,Kolkata,Documents verified
+HF-CLM-0050,Tina Mathur,47,Female,HF-POL-47947,Silver Plan,Medanta,Diabetes Type 2,2024-04-15,2024-04-30,35755.73,27593.19,Pending,Bengaluru,
+HF-CLM-0051,Arjun Sharma,28,Male,HF-POL-67104,Basic Plan,Ruby Hall Clinic,Hypertension,2024-04-16,2024-04-30,277395.97,214894.42,Under Review,Chennai,
+HF-CLM-0052,Priya Patel,54,Male,HF-POL-79547,Gold Plan,Narayana Health,Typhoid,2023-12-14,2023-12-18,136562.11,,Rejected,Hyderabad,Documents verified
+HF-CLM-0053,Rahul Verma,63,Male,HF-POL-33218,Basic Plan,Lilavati Hospital,COVID-19,2023-05-30,2023-06-04,82922.36,74968.95,Under Review,Lucknow,
+HF-CLM-0054,Sneha Iyer,52,Female,HF-POL-92756,Platinum Plan,Max Healthcare,COVID-19,2023-11-27,2023-12-11,388534.36,301465.8,Approved,Pune,
+HF-CLM-0055,Vikram Singh,45,Female,HF-POL-20057,Silver Plan,Wockhardt,COVID-19,2023-03-17,2023-03-22,187388.28,,Under Review,Ahmedabad,
+HF-CLM-0056,Anjali Gupta,58,Male,HF-POL-52143,Basic Plan,Ruby Hall Clinic,Dengue,2024-07-21,2024-08-03,296873.81,,Approved,Ahmedabad,Documents verified
+HF-CLM-0057,Rohan Mehta,67,Female,HF-POL-67595,Gold Plan,Narayana Health,Typhoid,2023-12-18,2023-12-30,38310.01,23585.82,Pending,Kolkata,Network hospital
+HF-CLM-0058,Divya Nair,26,Female,HF-POL-22387,Basic Plan,Max Healthcare,Appendicitis,2023-12-13,2023-12-24,241164.92,207141.89,Rejected,Pune,Documents verified
+HF-CLM-0059,Karan Joshi,66,Female,HF-POL-26901,Silver Plan,Max Healthcare,Asthma,2024-08-19,2024-08-30,60864.21,60077.76,Under Review,Pune,
+HF-CLM-0060,Pooja Rao,55,Male,HF-POL-94675,Basic Plan,Ruby Hall Clinic,Typhoid,2023-05-11,2023-05-22,282618.19,282297.6,Approved,Pune,Pre-existing condition
+HF-CLM-0061,Amit Kumar,30,Male,HF-POL-20114,Platinum Plan,Fortis Healthcare,Asthma,2023-07-04,2023-07-08,139984.28,94741.65,Approved,Pune,
+HF-CLM-0062,Neha Agarwal,66,Male,HF-POL-67366,Silver Plan,Medanta,Typhoid,2023-05-15,2023-05-25,153804.35,,Rejected,Ahmedabad,
+HF-CLM-0063,Suresh Pillai,41,Female,HF-POL-35430,Platinum Plan,Wockhardt,Cataract,2023-10-19,2023-11-01,300671.92,244628.02,Under Review,Chennai,
+HF-CLM-0064,Kavya Reddy,60,Male,HF-POL-42768,Silver Plan,Lilavati Hospital,Typhoid,2024-01-27,2024-02-05,213346.62,197720.37,Approved,Jaipur,
+HF-CLM-0065,Manish Tiwari,50,Male,HF-POL-67340,Silver Plan,Manipal Hospital,Cataract,2023-05-08,2023-05-13,38130.67,,Pending,Mumbai,Network hospital
+HF-CLM-0066,Ritu Bhandari,45,Male,HF-POL-13694,Platinum Plan,Fortis Healthcare,Typhoid,2023-02-24,2023-03-03,203292.81,202847.63,Rejected,Bengaluru,Documents verified
+HF-CLM-0067,Deepak Malhotra,67,Female,HF-POL-68799,Silver Plan,Fortis Healthcare,Diabetes Type 2,2023-10-21,2023-11-05,332755.83,218127.13,Pending,Hyderabad,
+HF-CLM-0068,Swati Desai,71,Female,HF-POL-41147,Platinum Plan,Fortis Healthcare,Diabetes Type 2,2023-06-03,2023-06-12,376389.25,289556.97,Rejected,Kolkata,
+HF-CLM-0069,Nikhil Saxena,23,Male,HF-POL-28818,Platinum Plan,Medanta,Diabetes Type 2,2024-04-13,2024-04-15,48788.87,40919.01,Pending,Hyderabad,
+HF-CLM-0070,Asha Krishnan,45,Male,HF-POL-78951,Silver Plan,Medanta,Cataract,2024-03-02,2024-03-05,267426.66,,Approved,Kolkata,Pre-existing condition
+HF-CLM-0071,Rajesh Yadav,68,Male,HF-POL-86271,Platinum Plan,AIIMS,Diabetes Type 2,2023-09-17,2023-09-29,11415.68,8423.87,Pending,Jaipur,Pre-existing condition
+HF-CLM-0072,Sunita Choudhary,62,Male,HF-POL-27675,Silver Plan,Lilavati Hospital,Diabetes Type 2,2023-06-29,2023-07-13,312761.32,274653.14,Pending,Hyderabad,Documents verified
+HF-CLM-0073,Vivek Pandey,56,Female,HF-POL-43202,Silver Plan,Manipal Hospital,Appendicitis,2023-07-24,2023-08-08,21552.85,17374.9,Pending,Mumbai,
+HF-CLM-0074,Meera Nambiar,69,Female,HF-POL-60678,Platinum Plan,AIIMS,Cataract,2023-12-06,2023-12-11,54167.63,51773.13,Under Review,Pune,
+HF-CLM-0075,Sanjay Bhatt,60,Male,HF-POL-81496,Platinum Plan,Narayana Health,Hypertension,2024-06-15,2024-06-20,321453.49,203020.64,Approved,Pune,
+HF-CLM-0076,Lata Dubey,50,Female,HF-POL-68606,Silver Plan,Narayana Health,COVID-19,2023-10-30,2023-11-04,181136.73,120756.23,Under Review,Chennai,
+HF-CLM-0077,Harish Rathore,69,Male,HF-POL-14081,Gold Plan,Wockhardt,Cataract,2023-02-28,2023-03-02,270117.64,217508.02,Approved,Bengaluru,Documents verified
+HF-CLM-0078,Preeti Kulkarni,24,Male,HF-POL-99006,Basic Plan,Narayana Health,Typhoid,2023-08-30,2023-09-12,259839.34,254587.17,Under Review,Delhi,
+HF-CLM-0079,Anil Srivastava,29,Male,HF-POL-34385,Basic Plan,Ruby Hall Clinic,Kidney Stone,2023-05-21,2023-05-30,149945.23,106682.42,Approved,Chennai,
+HF-CLM-0080,Smita Hegde,53,Male,HF-POL-26074,Gold Plan,Fortis Healthcare,Cataract,2023-09-24,2023-10-06,181277.88,129474.24,Rejected,Ahmedabad,Documents verified
+HF-CLM-0081,Gaurav Chauhan,56,Female,HF-POL-49315,Gold Plan,AIIMS,Typhoid,2023-11-24,2023-12-05,142232.99,,Rejected,Delhi,Awaiting discharge summary
+HF-CLM-0082,Nidhi Mishra,57,Female,HF-POL-71263,Gold Plan,Wockhardt,Hypertension,2023-05-23,2023-05-27,317197.36,,Approved,Chennai,Network hospital
+HF-CLM-0083,Tarun Kapoor,30,Female,HF-POL-94192,Silver Plan,Lilavati Hospital,Cataract,2024-05-05,2024-05-14,167264.07,138822.52,Pending,Bengaluru,
+HF-CLM-0084,Renu Shukla,54,Male,HF-POL-26274,Gold Plan,Max Healthcare,Dengue,2024-07-18,2024-07-29,237175.47,154546.66,Rejected,Pune,
+HF-CLM-0085,Alok Banerjee,27,Female,HF-POL-35729,Platinum Plan,AIIMS,Appendicitis,2023-08-19,2023-08-25,379255.84,270644.3,Approved,Jaipur,
+HF-CLM-0086,Pallavi Jain,64,Female,HF-POL-83874,Silver Plan,Apollo Hospitals,Hypertension,2023-06-22,2023-07-02,376934.76,,Approved,Lucknow,Pre-existing condition
+HF-CLM-0087,Siddharth Ghosh,62,Female,HF-POL-94136,Platinum Plan,Lilavati Hospital,Fracture,2023-08-04,2023-08-17,230994.19,141394.86,Under Review,Chennai,Network hospital
+HF-CLM-0088,Usha Patil,35,Female,HF-POL-89516,Gold Plan,Narayana Health,Typhoid,2023-03-16,2023-03-28,28665.65,22751.94,Pending,Kolkata,Awaiting discharge summary
+HF-CLM-0089,Mohit Tripathi,39,Female,HF-POL-42495,Gold Plan,Fortis Healthcare,Diabetes Type 2,2024-01-15,2024-01-24,226852.23,178439.47,Pending,Kolkata,
+HF-CLM-0090,Rekha Naik,58,Female,HF-POL-34881,Gold Plan,Lilavati Hospital,Asthma,2024-03-04,2024-03-08,385260.91,356517.03,Under Review,Ahmedabad,Pre-existing condition
+HF-CLM-0091,Abhishek Sen,37,Male,HF-POL-86460,Platinum Plan,Apollo Hospitals,Diabetes Type 2,2024-05-24,2024-05-25,40569.39,31761.46,Pending,Ahmedabad,
+HF-CLM-0092,Nalini Varma,38,Female,HF-POL-62855,Platinum Plan,Apollo Hospitals,Kidney Stone,2024-04-26,2024-05-01,216992.85,167599.01,Approved,Lucknow,
+HF-CLM-0093,Vishal Thakur,54,Female,HF-POL-82070,Platinum Plan,Wockhardt,COVID-19,2023-07-19,2023-07-25,223523.06,,Approved,Bengaluru,Documents verified
+HF-CLM-0094,Anita Doshi,70,Male,HF-POL-36090,Basic Plan,Ruby Hall Clinic,Diabetes Type 2,2024-02-08,2024-02-14,318984.41,311194.63,Approved,Mumbai,Awaiting discharge summary
+HF-CLM-0095,Prakash Menon,54,Male,HF-POL-52987,Platinum Plan,AIIMS,Kidney Stone,2023-12-08,2023-12-21,192128.94,161869.44,Pending,Lucknow,Pre-existing condition
+HF-CLM-0096,Shreya Chatterjee,52,Male,HF-POL-58281,Platinum Plan,Fortis Healthcare,Kidney Stone,2024-06-03,2024-06-17,206337.07,170263.1,Pending,Mumbai,
+HF-CLM-0097,Dinesh Rawat,58,Male,HF-POL-16731,Basic Plan,AIIMS,Asthma,2024-04-30,2024-05-05,386992.92,352343.44,Under Review,Bengaluru,
+HF-CLM-0098,Komal Ahuja,50,Female,HF-POL-64890,Gold Plan,Medanta,Fracture,2023-09-06,2023-09-07,231165.26,156340.24,Under Review,Jaipur,
+HF-CLM-0099,Ramesh Bajaj,55,Male,HF-POL-83516,Platinum Plan,Lilavati Hospital,Asthma,2024-04-27,2024-05-11,340108.91,300081.52,Under Review,Pune,Awaiting discharge summary
+HF-CLM-0100,Tina Mathur,68,Female,HF-POL-89963,Basic Plan,Manipal Hospital,Fracture,2024-04-15,2024-04-30,215585.19,187634.02,Pending,Jaipur,Pre-existing condition
+HF-CLM-0101,Arjun Sharma,53,Female,HF-POL-72888,Platinum Plan,Ruby Hall Clinic,Appendicitis,2023-08-19,2023-08-24,309613.84,271251.44,Pending,Delhi,
+HF-CLM-0102,Priya Patel,71,Male,HF-POL-48070,Silver Plan,Max Healthcare,Hypertension,2024-07-10,2024-07-17,358825.38,264832.46,Pending,Ahmedabad,
+HF-CLM-0103,Rahul Verma,57,Female,HF-POL-27992,Silver Plan,Wockhardt,COVID-19,2023-09-20,2023-10-02,194236.31,158386.34,Rejected,Hyderabad,Documents verified
+HF-CLM-0104,Sneha Iyer,48,Female,HF-POL-71918,Silver Plan,AIIMS,Diabetes Type 2,2024-06-27,2024-07-01,256988.11,,Rejected,Kolkata,
+HF-CLM-0105,Vikram Singh,40,Male,HF-POL-21725,Gold Plan,Ruby Hall Clinic,Diabetes Type 2,2024-05-02,2024-05-10,261962.78,187276.67,Rejected,Kolkata,
+HF-CLM-0106,Anjali Gupta,53,Male,HF-POL-47941,Silver Plan,Apollo Hospitals,Appendicitis,2023-06-30,2023-07-15,368255.75,279431.66,Approved,Pune,Pre-existing condition
+HF-CLM-0107,Rohan Mehta,54,Female,HF-POL-45761,Gold Plan,Fortis Healthcare,Typhoid,2024-04-10,2024-04-21,219603.69,214206.75,Rejected,Ahmedabad,
+HF-CLM-0108,Divya Nair,58,Male,HF-POL-33002,Basic Plan,Medanta,Asthma,2023-09-21,2023-10-03,78548.63,71974.66,Pending,Delhi,Network hospital
+HF-CLM-0109,Karan Joshi,22,Female,HF-POL-60275,Gold Plan,Lilavati Hospital,Appendicitis,2023-04-08,2023-04-11,392765.65,382683.42,Pending,Chennai,
+HF-CLM-0110,Pooja Rao,64,Male,HF-POL-71000,Platinum Plan,AIIMS,Kidney Stone,2024-08-09,2024-08-10,108313.49,75226.0,Pending,Delhi,
+HF-CLM-0111,Amit Kumar,31,Female,HF-POL-89395,Platinum Plan,Medanta,Asthma,2023-10-30,2023-11-05,247777.05,161904.34,Under Review,Jaipur,
+HF-CLM-0112,Neha Agarwal,27,Female,HF-POL-79228,Platinum Plan,Fortis Healthcare,COVID-19,2023-08-12,2023-08-25,102748.84,97534.75,Approved,Mumbai,
+HF-CLM-0113,Suresh Pillai,42,Female,HF-POL-25235,Gold Plan,Wockhardt,Cataract,2024-07-14,2024-07-29,204667.39,135068.39,Approved,Jaipur,Network hospital
+HF-CLM-0114,Kavya Reddy,57,Female,HF-POL-98181,Platinum Plan,Apollo Hospitals,Kidney Stone,2023-02-26,2023-03-06,57118.01,47154.6,Pending,Mumbai,
+HF-CLM-0115,Manish Tiwari,56,Male,HF-POL-19046,Basic Plan,Apollo Hospitals,Appendicitis,2023-08-12,2023-08-22,33846.66,29790.27,Under Review,Bengaluru,
+HF-CLM-0116,Ritu Bhandari,45,Female,HF-POL-68790,Basic Plan,Medanta,Hypertension,2023-05-19,2023-06-01,258402.38,254658.91,Rejected,Pune,Documents verified
+HF-CLM-0117,Deepak Malhotra,36,Male,HF-POL-12979,Platinum Plan,Lilavati Hospital,Asthma,2023-07-02,2023-07-11,160258.16,,Under Review,Jaipur,Network hospital
+HF-CLM-0118,Swati Desai,34,Male,HF-POL-14222,Basic Plan,Wockhardt,Diabetes Type 2,2023-08-24,2023-08-28,186946.99,,Rejected,Hyderabad,Documents verified
+HF-CLM-0119,Nikhil Saxena,25,Male,HF-POL-15798,Basic Plan,Lilavati Hospital,Fracture,2023-04-14,2023-04-24,18262.63,16095.12,Rejected,Mumbai,Awaiting discharge summary
+HF-CLM-0120,Asha Krishnan,58,Female,HF-POL-41051,Platinum Plan,AIIMS,Asthma,2024-05-30,2024-06-04,97493.8,80963.15,Rejected,Kolkata,Pre-existing condition
+HF-CLM-0121,Rajesh Yadav,33,Female,HF-POL-82856,Basic Plan,Apollo Hospitals,Typhoid,2023-10-09,2023-10-10,224903.66,201082.95,Under Review,Jaipur,Pre-existing condition
+HF-CLM-0122,Sunita Choudhary,52,Male,HF-POL-39536,Platinum Plan,AIIMS,Cataract,2024-03-02,2024-03-09,63940.96,57659.81,Approved,Jaipur,Network hospital
+HF-CLM-0123,Vivek Pandey,43,Male,HF-POL-68954,Platinum Plan,Fortis Healthcare,Asthma,2024-03-02,2024-03-11,214346.77,150471.06,Rejected,Mumbai,Pre-existing condition
+HF-CLM-0124,Meera Nambiar,26,Male,HF-POL-87015,Gold Plan,Lilavati Hospital,Fracture,2024-01-22,2024-02-02,243962.93,,Pending,Chennai,Documents verified
+HF-CLM-0125,Sanjay Bhatt,70,Female,HF-POL-41797,Gold Plan,Medanta,Fracture,2023-08-05,2023-08-20,80059.36,71953.49,Pending,Chennai,Network hospital
+HF-CLM-0126,Lata Dubey,53,Female,HF-POL-22924,Basic Plan,Narayana Health,Fracture,2024-04-22,2024-05-01,261244.93,194329.09,Pending,Pune,Network hospital
+HF-CLM-0127,Harish Rathore,57,Female,HF-POL-48691,Gold Plan,Manipal Hospital,Typhoid,2023-02-16,2023-02-26,346313.51,210034.97,Rejected,Kolkata,
+HF-CLM-0128,Preeti Kulkarni,70,Female,HF-POL-94108,Basic Plan,Lilavati Hospital,Dengue,2023-09-09,2023-09-17,222503.8,163546.01,Pending,Bengaluru,Awaiting discharge summary
+HF-CLM-0129,Anil Srivastava,25,Male,HF-POL-19742,Silver Plan,Apollo Hospitals,Kidney Stone,2024-07-13,2024-07-21,77698.87,77398.13,Rejected,Hyderabad,Documents verified
+HF-CLM-0130,Smita Hegde,62,Female,HF-POL-96413,Basic Plan,Apollo Hospitals,Diabetes Type 2,2023-06-04,2023-06-05,91394.27,57046.48,Under Review,Mumbai,Documents verified
+HF-CLM-0131,Gaurav Chauhan,66,Female,HF-POL-33496,Silver Plan,Fortis Healthcare,Asthma,2024-06-26,2024-07-08,113522.59,68891.98,Rejected,Hyderabad,Awaiting discharge summary
+HF-CLM-0132,Nidhi Mishra,45,Female,HF-POL-70161,Gold Plan,Manipal Hospital,Appendicitis,2024-06-23,2024-06-28,327009.68,248121.4,Approved,Mumbai,Documents verified
+HF-CLM-0133,Tarun Kapoor,66,Male,HF-POL-20837,Basic Plan,Medanta,Typhoid,2024-02-20,2024-02-27,153981.98,131608.28,Approved,Jaipur,Documents verified
+HF-CLM-0134,Renu Shukla,39,Male,HF-POL-19744,Platinum Plan,Ruby Hall Clinic,COVID-19,2023-08-24,2023-08-28,361002.82,298445.96,Approved,Bengaluru,
+HF-CLM-0135,Alok Banerjee,67,Female,HF-POL-20084,Platinum Plan,AIIMS,COVID-19,2023-11-19,2023-11-20,384780.33,346649.29,Rejected,Lucknow,
+HF-CLM-0136,Pallavi Jain,30,Male,HF-POL-75639,Platinum Plan,Apollo Hospitals,Hypertension,2024-02-03,2024-02-14,359127.68,324020.69,Under Review,Hyderabad,
+HF-CLM-0137,Siddharth Ghosh,71,Female,HF-POL-13883,Platinum Plan,Lilavati Hospital,Cataract,2023-03-19,2023-03-25,244041.65,204566.32,Rejected,Pune,
+HF-CLM-0138,Usha Patil,71,Female,HF-POL-42302,Silver Plan,Fortis Healthcare,Appendicitis,2024-01-20,2024-01-27,78366.45,58933.85,Rejected,Kolkata,
+HF-CLM-0139,Mohit Tripathi,41,Female,HF-POL-57175,Platinum Plan,Fortis Healthcare,Dengue,2023-06-07,2023-06-19,158900.68,101157.47,Approved,Bengaluru,Network hospital
+HF-CLM-0140,Rekha Naik,44,Male,HF-POL-88240,Platinum Plan,Medanta,Diabetes Type 2,2024-04-04,2024-04-13,224122.3,136827.73,Pending,Kolkata,Network hospital
+HF-CLM-0141,Abhishek Sen,58,Male,HF-POL-99825,Basic Plan,AIIMS,Dengue,2023-03-28,2023-04-09,360948.74,357797.38,Pending,Chennai,Pre-existing condition
+HF-CLM-0142,Nalini Varma,52,Male,HF-POL-57333,Platinum Plan,Manipal Hospital,Cataract,2024-05-19,2024-05-22,29990.52,23045.94,Rejected,Ahmedabad,Documents verified
+HF-CLM-0143,Vishal Thakur,46,Female,HF-POL-67700,Platinum Plan,Medanta,COVID-19,2023-05-19,2023-05-24,7673.11,7186.98,Rejected,Chennai,Pre-existing condition
+HF-CLM-0144,Anita Doshi,40,Female,HF-POL-85481,Gold Plan,Narayana Health,Kidney Stone,2023-07-25,2023-08-02,129102.4,127487.34,Pending,Kolkata,Pre-existing condition
+HF-CLM-0145,Prakash Menon,65,Male,HF-POL-70505,Gold Plan,Lilavati Hospital,Appendicitis,2023-04-27,2023-05-12,227720.95,186333.04,Approved,Kolkata,
+HF-CLM-0146,Shreya Chatterjee,67,Female,HF-POL-59412,Silver Plan,Lilavati Hospital,COVID-19,2024-05-26,2024-05-29,255167.74,220328.46,Under Review,Lucknow,Network hospital
+HF-CLM-0147,Dinesh Rawat,24,Female,HF-POL-80373,Silver Plan,Fortis Healthcare,Fracture,2024-07-01,2024-07-10,369780.82,283740.32,Pending,Bengaluru,
+HF-CLM-0148,Komal Ahuja,70,Female,HF-POL-66420,Silver Plan,Apollo Hospitals,Hypertension,2023-02-15,2023-02-25,393525.24,299019.01,Pending,Hyderabad,
+HF-CLM-0149,Ramesh Bajaj,47,Female,HF-POL-99070,Gold Plan,Narayana Health,Diabetes Type 2,2024-06-15,2024-06-24,234304.73,182362.05,Under Review,Delhi,Pre-existing condition
+HF-CLM-0150,Tina Mathur,68,Male,HF-POL-55656,Platinum Plan,Narayana Health,Cataract,2024-03-01,2024-03-16,384882.51,,Rejected,Jaipur,Network hospital
+HF-CLM-0151,Arjun Sharma,26,Female,HF-POL-15856,Silver Plan,Apollo Hospitals,Typhoid,2023-12-23,2023-12-31,43561.1,34020.3,Approved,Bengaluru,
+HF-CLM-0152,Priya Patel,57,Female,HF-POL-70562,Gold Plan,Medanta,Dengue,2023-09-07,2023-09-16,73909.03,,Rejected,Kolkata,Network hospital
+HF-CLM-0153,Rahul Verma,59,Female,HF-POL-60965,Silver Plan,Manipal Hospital,Fracture,2023-01-30,2023-02-11,247572.24,,Pending,Delhi,
+HF-CLM-0154,Sneha Iyer,42,Male,HF-POL-69972,Silver Plan,Max Healthcare,Cataract,2023-04-15,2023-04-28,349431.84,,Pending,Lucknow,Network hospital
+HF-CLM-0155,Vikram Singh,33,Female,HF-POL-90541,Silver Plan,AIIMS,Typhoid,2024-02-06,2024-02-16,50121.67,39252.5,Approved,Hyderabad,Pre-existing condition
+HF-CLM-0156,Anjali Gupta,46,Female,HF-POL-88174,Gold Plan,Wockhardt,Kidney Stone,2023-04-30,2023-05-03,152455.9,,Under Review,Bengaluru,Network hospital
+HF-CLM-0157,Rohan Mehta,32,Female,HF-POL-47858,Gold Plan,AIIMS,Typhoid,2024-07-04,2024-07-16,368068.59,246346.07,Under Review,Lucknow,Documents verified
+HF-CLM-0158,Divya Nair,46,Female,HF-POL-63626,Basic Plan,Medanta,Cataract,2024-01-03,2024-01-04,196420.52,,Under Review,Bengaluru,Documents verified
+HF-CLM-0159,Karan Joshi,36,Female,HF-POL-32047,Basic Plan,Wockhardt,Cataract,2024-08-01,2024-08-02,319372.95,195800.54,Approved,Lucknow,Documents verified
+HF-CLM-0160,Pooja Rao,70,Male,HF-POL-67850,Gold Plan,Medanta,Hypertension,2023-10-02,2023-10-15,219526.94,179313.41,Rejected,Chennai,
+HF-CLM-0161,Amit Kumar,29,Male,HF-POL-37509,Platinum Plan,Wockhardt,Kidney Stone,2023-02-03,2023-02-11,108812.01,69073.12,Rejected,Lucknow,Awaiting discharge summary
+HF-CLM-0162,Neha Agarwal,44,Female,HF-POL-88231,Gold Plan,Narayana Health,Appendicitis,2023-07-31,2023-08-14,86742.37,,Pending,Lucknow,Pre-existing condition
+HF-CLM-0163,Suresh Pillai,70,Female,HF-POL-17770,Platinum Plan,AIIMS,Dengue,2024-06-10,2024-06-25,273323.23,,Rejected,Bengaluru,
+HF-CLM-0164,Kavya Reddy,31,Female,HF-POL-92288,Basic Plan,Medanta,Cataract,2023-11-26,2023-12-10,102784.12,77815.83,Approved,Delhi,Network hospital
+HF-CLM-0165,Manish Tiwari,53,Female,HF-POL-86278,Silver Plan,Fortis Healthcare,Cataract,2024-06-11,2024-06-23,114899.15,85901.88,Pending,Delhi,
+HF-CLM-0166,Ritu Bhandari,39,Female,HF-POL-47171,Platinum Plan,Ruby Hall Clinic,COVID-19,2024-07-01,2024-07-08,91042.82,62340.71,Rejected,Lucknow,
+HF-CLM-0167,Deepak Malhotra,28,Female,HF-POL-12134,Silver Plan,AIIMS,Cataract,2024-05-11,2024-05-24,140777.15,87192.26,Under Review,Mumbai,Network hospital
+HF-CLM-0168,Swati Desai,39,Male,HF-POL-95798,Platinum Plan,Max Healthcare,Hypertension,2023-07-27,2023-08-08,364215.85,262507.19,Pending,Bengaluru,Documents verified
+HF-CLM-0169,Nikhil Saxena,63,Male,HF-POL-22475,Silver Plan,Manipal Hospital,Cataract,2024-02-10,2024-02-21,125676.15,87176.21,Approved,Bengaluru,
+HF-CLM-0170,Asha Krishnan,66,Female,HF-POL-25806,Basic Plan,AIIMS,Cataract,2023-08-20,2023-08-29,273593.18,,Approved,Hyderabad,Network hospital
+HF-CLM-0171,Rajesh Yadav,45,Female,HF-POL-27973,Basic Plan,AIIMS,Dengue,2023-04-02,2023-04-14,323352.95,,Approved,Jaipur,
+HF-CLM-0172,Sunita Choudhary,62,Male,HF-POL-63963,Basic Plan,Manipal Hospital,Hypertension,2023-01-09,2023-01-19,261757.98,232695.73,Approved,Bengaluru,
+HF-CLM-0173,Vivek Pandey,72,Male,HF-POL-42477,Platinum Plan,Fortis Healthcare,Fracture,2023-05-07,2023-05-17,293353.61,226397.26,Pending,Mumbai,
+HF-CLM-0174,Meera Nambiar,40,Male,HF-POL-41370,Basic Plan,Medanta,Hypertension,2023-11-05,2023-11-09,209510.91,188379.11,Rejected,Ahmedabad,
+HF-CLM-0175,Sanjay Bhatt,45,Female,HF-POL-27299,Basic Plan,Wockhardt,Kidney Stone,2023-03-14,2023-03-23,356046.19,,Pending,Jaipur,
+HF-CLM-0176,Lata Dubey,59,Male,HF-POL-11807,Platinum Plan,Manipal Hospital,Diabetes Type 2,2023-06-26,2023-07-09,191050.78,120208.53,Approved,Kolkata,
+HF-CLM-0177,Harish Rathore,47,Male,HF-POL-93956,Gold Plan,Max Healthcare,Hypertension,2023-10-21,2023-11-01,286488.49,220432.87,Pending,Delhi,
+HF-CLM-0178,Preeti Kulkarni,70,Male,HF-POL-50654,Basic Plan,Manipal Hospital,Diabetes Type 2,2023-07-28,2023-08-10,66373.97,55394.05,Rejected,Delhi,Network hospital
+HF-CLM-0179,Anil Srivastava,64,Male,HF-POL-25655,Silver Plan,AIIMS,Diabetes Type 2,2023-04-29,2023-05-07,246857.23,,Rejected,Ahmedabad,Pre-existing condition
+HF-CLM-0180,Smita Hegde,30,Female,HF-POL-25473,Silver Plan,Narayana Health,Kidney Stone,2024-06-19,2024-06-28,314279.91,209557.19,Pending,Jaipur,Documents verified
+HF-CLM-0181,Gaurav Chauhan,54,Female,HF-POL-17266,Basic Plan,Wockhardt,Dengue,2023-09-27,2023-10-09,390144.98,311514.78,Pending,Bengaluru,Pre-existing condition
+HF-CLM-0182,Nidhi Mishra,54,Male,HF-POL-15772,Silver Plan,Manipal Hospital,Diabetes Type 2,2023-04-16,2023-05-01,231695.36,160185.31,Under Review,Pune,Network hospital
+HF-CLM-0183,Tarun Kapoor,67,Female,HF-POL-39427,Platinum Plan,Manipal Hospital,Kidney Stone,2023-06-03,2023-06-06,372808.23,306129.96,Pending,Chennai,
+HF-CLM-0184,Renu Shukla,33,Male,HF-POL-77603,Silver Plan,Medanta,Hypertension,2023-03-21,2023-03-31,152259.23,146287.08,Under Review,Chennai,
+HF-CLM-0185,Alok Banerjee,40,Female,HF-POL-91620,Gold Plan,Lilavati Hospital,Typhoid,2023-11-15,2023-11-21,39122.28,29246.55,Under Review,Hyderabad,
+HF-CLM-0186,Pallavi Jain,48,Male,HF-POL-40539,Platinum Plan,Apollo Hospitals,Typhoid,2024-07-13,2024-07-26,319409.55,,Approved,Kolkata,
+HF-CLM-0187,Siddharth Ghosh,25,Male,HF-POL-46677,Silver Plan,Apollo Hospitals,Fracture,2023-11-11,2023-11-13,86051.78,66081.43,Under Review,Pune,Network hospital
+HF-CLM-0188,Usha Patil,47,Male,HF-POL-87580,Silver Plan,Medanta,Dengue,2023-03-28,2023-04-07,42752.92,,Rejected,Chennai,Pre-existing condition
+HF-CLM-0189,Mohit Tripathi,42,Female,HF-POL-45645,Gold Plan,Fortis Healthcare,Fracture,2023-11-19,2023-12-04,321322.64,287307.79,Rejected,Lucknow,Documents verified
+HF-CLM-0190,Rekha Naik,56,Female,HF-POL-37215,Basic Plan,Max Healthcare,Cataract,2023-06-09,2023-06-11,69928.12,53327.54,Pending,Delhi,Documents verified
+HF-CLM-0191,Abhishek Sen,24,Male,HF-POL-52964,Gold Plan,Fortis Healthcare,Fracture,2023-06-11,2023-06-24,275991.66,242528.0,Pending,Kolkata,
+HF-CLM-0192,Nalini Varma,47,Female,HF-POL-82869,Gold Plan,Fortis Healthcare,Cataract,2023-02-20,2023-03-03,123042.08,82382.47,Approved,Bengaluru,Documents verified
+HF-CLM-0193,Vishal Thakur,47,Female,HF-POL-99952,Silver Plan,Wockhardt,COVID-19,2023-01-13,2023-01-14,332997.07,217209.36,Pending,Delhi,Documents verified
+HF-CLM-0194,Anita Doshi,43,Male,HF-POL-15596,Basic Plan,Apollo Hospitals,Dengue,2023-03-08,2023-03-12,361485.95,235514.1,Under Review,Kolkata,Network hospital
+HF-CLM-0195,Prakash Menon,35,Male,HF-POL-46042,Platinum Plan,Lilavati Hospital,Dengue,2023-01-31,2023-02-07,274869.1,,Approved,Lucknow,
+HF-CLM-0196,Shreya Chatterjee,25,Male,HF-POL-46670,Basic Plan,AIIMS,Kidney Stone,2023-09-09,2023-09-20,121566.54,99718.05,Rejected,Jaipur,Awaiting discharge summary
+HF-CLM-0197,Dinesh Rawat,52,Female,HF-POL-55093,Platinum Plan,Medanta,Appendicitis,2024-07-10,2024-07-23,12714.34,11256.62,Rejected,Mumbai,Pre-existing condition
+HF-CLM-0198,Komal Ahuja,52,Female,HF-POL-86544,Gold Plan,AIIMS,Hypertension,2023-08-13,2023-08-14,358827.09,223705.9,Rejected,Hyderabad,Pre-existing condition
+HF-CLM-0199,Ramesh Bajaj,36,Female,HF-POL-56504,Gold Plan,AIIMS,Fracture,2024-06-30,2024-07-14,317538.7,287569.36,Pending,Pune,
+HF-CLM-0200,Tina Mathur,58,Male,HF-POL-74517,Platinum Plan,AIIMS,Cataract,2023-01-29,2023-02-10,281721.52,232544.94,Approved,Delhi,Documents verified
